@@ -1,0 +1,5 @@
+$ip = Read-Host '输入已确认的机器人 IPv4'
+$key = Read-Host '输入私钥完整路径，不带引号'
+if (-not (Test-Path -LiteralPath $key -PathType Leaf)) { throw '私钥文件不存在' }
+ping -n 4 $ip
+ssh -i "$key" "run@$ip"

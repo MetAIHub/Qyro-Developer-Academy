@@ -1,0 +1,3 @@
+ip -br -4 addr
+printenv SSH_CONNECTION
+exit
