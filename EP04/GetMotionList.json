@@ -1,0 +1,532 @@
+{
+  "header": {
+    "header": {
+      "stamp": {
+        "sec": 0,
+        "nanosec": 0
+      },
+      "code": 0
+    },
+    "status": {
+      "value": 1,
+      "reason": 0
+    },
+    "message": ""
+  },
+  "motion_list": [
+    {
+      "motion_name": "wave_hand",
+      "motion_id": 3001,
+      "motion_name_code": 1245,
+      "motion_type": 1,
+      "motion_list_type": [
+        1
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "handshake",
+      "motion_id": 3002,
+      "motion_name_code": 1246,
+      "motion_type": 1,
+      "motion_list_type": [
+        1
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "waving",
+      "motion_id": 3004,
+      "motion_name_code": 1248,
+      "motion_type": 1,
+      "motion_list_type": [
+        1
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "happy_emotion",
+      "motion_id": 3005,
+      "motion_name_code": 1249,
+      "motion_type": 1,
+      "motion_list_type": [
+        1
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "heart_gesture",
+      "motion_id": 3007,
+      "motion_name_code": 1251,
+      "motion_type": 1,
+      "motion_list_type": [
+        1
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "cheer_up",
+      "motion_id": 3008,
+      "motion_name_code": 1252,
+      "motion_type": 1,
+      "motion_list_type": [
+        1
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "stretch",
+      "motion_id": 3010,
+      "motion_name_code": 1254,
+      "motion_type": 1,
+      "motion_list_type": [
+        1
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "hug",
+      "motion_id": 3018,
+      "motion_name_code": 1262,
+      "motion_type": 1,
+      "motion_list_type": [
+        1
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "reject",
+      "motion_id": 3021,
+      "motion_name_code": 1265,
+      "motion_type": 1,
+      "motion_list_type": [
+        1
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "official_show_a",
+      "motion_id": 3022,
+      "motion_name_code": 1266,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": false
+    },
+    {
+      "motion_name": "lie_down",
+      "motion_id": 3044,
+      "motion_name_code": 1288,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": false
+    },
+    {
+      "motion_name": "stand_up",
+      "motion_id": 3045,
+      "motion_name_code": 1289,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": false
+    },
+    {
+      "motion_name": "dance_a",
+      "motion_id": 3046,
+      "motion_name_code": 1494,
+      "motion_type": 1,
+      "motion_list_type": [
+        1
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "dance_b",
+      "motion_id": 3047,
+      "motion_name_code": 1495,
+      "motion_type": 1,
+      "motion_list_type": [
+        1
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "dance_c",
+      "motion_id": 3048,
+      "motion_name_code": 1496,
+      "motion_type": 1,
+      "motion_list_type": [
+        1
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "boxing",
+      "motion_id": 3049,
+      "motion_name_code": 1585,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "street_dance",
+      "motion_id": 3051,
+      "motion_name_code": 1744,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "fist_bump_left",
+      "motion_id": 3055,
+      "motion_name_code": 1247,
+      "motion_type": 1,
+      "motion_list_type": [
+        1
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "fold_pose",
+      "motion_id": 3057,
+      "motion_name_code": 0,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": false
+    },
+    {
+      "motion_name": "lie_face_down",
+      "motion_id": 3060,
+      "motion_name_code": 0,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 4,
+      "motion_modes": [],
+      "interruptible": false
+    },
+    {
+      "motion_name": "phone_call",
+      "motion_id": 3061,
+      "motion_name_code": 0,
+      "motion_type": 1,
+      "motion_list_type": [],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "basketball",
+      "motion_id": 3062,
+      "motion_name_code": 0,
+      "motion_type": 1,
+      "motion_list_type": [],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "singing",
+      "motion_id": 3063,
+      "motion_name_code": 0,
+      "motion_type": 1,
+      "motion_list_type": [],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "knock_door",
+      "motion_id": 3064,
+      "motion_name_code": 0,
+      "motion_type": 1,
+      "motion_list_type": [],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "knock_gong",
+      "motion_id": 3065,
+      "motion_name_code": 0,
+      "motion_type": 1,
+      "motion_list_type": [],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "wipe_sweat",
+      "motion_id": 3066,
+      "motion_name_code": 0,
+      "motion_type": 1,
+      "motion_list_type": [],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "drumming",
+      "motion_id": 3067,
+      "motion_name_code": 0,
+      "motion_type": 1,
+      "motion_list_type": [],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "badminton",
+      "motion_id": 3068,
+      "motion_name_code": 0,
+      "motion_type": 1,
+      "motion_list_type": [],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "driving",
+      "motion_id": 3069,
+      "motion_name_code": 0,
+      "motion_type": 1,
+      "motion_list_type": [],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "boxing",
+      "motion_id": 3070,
+      "motion_name_code": 0,
+      "motion_type": 1,
+      "motion_list_type": [],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "conducting",
+      "motion_id": 3071,
+      "motion_name_code": 0,
+      "motion_type": 1,
+      "motion_list_type": [],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "vital_moment",
+      "motion_id": 3073,
+      "motion_name_code": 2540,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "star_sliding",
+      "motion_id": 3074,
+      "motion_name_code": 2541,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "energetic_bounce",
+      "motion_id": 3075,
+      "motion_name_code": 2542,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "magic_rhythm",
+      "motion_id": 3076,
+      "motion_name_code": 2543,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "shiny_entrance",
+      "motion_id": 3077,
+      "motion_name_code": 2544,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 2,
+      "motion_modes": [
+        3
+      ],
+      "interruptible": true
+    },
+    {
+      "motion_name": "casual_exit",
+      "motion_id": 3078,
+      "motion_name_code": 2545,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 2,
+      "motion_modes": [
+        3
+      ],
+      "interruptible": true
+    },
+    {
+      "motion_name": "joy_parade",
+      "motion_id": 3079,
+      "motion_name_code": 2546,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 2,
+      "motion_modes": [
+        3
+      ],
+      "interruptible": true
+    },
+    {
+      "motion_name": "goal_carnival",
+      "motion_id": 3080,
+      "motion_name_code": 2547,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 2,
+      "motion_modes": [
+        3
+      ],
+      "interruptible": true
+    },
+    {
+      "motion_name": "dream_feather",
+      "motion_id": 3090,
+      "motion_name_code": 2561,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "taiji_cloud",
+      "motion_id": 3091,
+      "motion_name_code": 2562,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "star_sprout",
+      "motion_id": 3092,
+      "motion_name_code": 2563,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "burst_beat",
+      "motion_id": 3093,
+      "motion_name_code": 2564,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    },
+    {
+      "motion_name": "neon_rhythm",
+      "motion_id": 3094,
+      "motion_name_code": 2565,
+      "motion_type": 1,
+      "motion_list_type": [
+        2
+      ],
+      "action_type": 2,
+      "motion_modes": [],
+      "interruptible": true
+    }
+  ]
+}

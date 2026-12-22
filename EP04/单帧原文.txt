@@ -1,0 +1,30 @@
+ros2 topic echo /upper_body_joint_states --once --qos-reliability best_effort
+header:
+  stamp:
+    sec: 1797844602
+    nanosec: 830499413
+  frame_id: q1_joint_state
+name:
+- left_shoulder_pitch_joint
+- left_shoulder_roll_joint
+- left_shoulder_yaw_joint
+- left_elbow_joint
+- right_shoulder_pitch_joint
+- right_shoulder_roll_joint
+- right_shoulder_yaw_joint
+- right_elbow_joint
+- waist_roll_joint
+- waist_yaw_joint
+position:
+- 0.013311505317687988
+- 0.22139006853103638
+- 0.02612888813018799
+- 1.0650432109832764
+- -0.004999041557312012
+- -0.20979338884353638
+- 0.024531245231628418
+- 1.0491740703582764
+- -0.021470248699188232
+- -0.0022524595260620117
+velocity: []
+effort: []
