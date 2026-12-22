@@ -1,0 +1,4 @@
+三个脚本均为教学重建，未上机复核。上传到家目录，确认权限、环境及服务后每次只选一个。
+python3 ~/q1_dialog.py  监听对话
+python3 ~/q1_touch.py  触摸后调用表情和播报，Ctrl+C 停止监听
+python3 ~/q1_photo.py  自动拍一张照片
