@@ -1,0 +1,44 @@
+name: 跟练问题
+description: 反馈连接、运行、下载或在线课堂问题
+title: "[跟练] "
+body:
+  - type: markdown
+    attributes:
+      value: 请勿公开私钥、完整 IP、设备序列号、联系方式或私人影像。粘贴日志前请先脱敏。
+  - type: dropdown
+    id: episode
+    attributes:
+      label: 课程
+      options:
+        - EP01 · Hello World
+        - EP02 · 第一次连接
+        - EP03 · 探索可用接口
+        - EP04 · 机身感知与运动控制
+        - 在线课堂或资料下载
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 设备和运行环境
+      description: 真机请写机型、固件和电脑系统，离线或在线跟练请写系统及浏览器版本。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: 从哪一步开始，执行了什么操作？
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 预期结果与实际现象
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: 脱敏后的报错信息（选填）
+      render: text
