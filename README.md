@@ -1,23 +1,27 @@
-# 启元机器人开发者实战课堂
+# 启元开发者实战课堂
 
-维护人 **小北** · 第 01–04 期配套资源
+[![启元 Q1 与 T1](docs/cover.webp)](https://metaihub.github.io/Qyro-Developer-Academy/)
 
-![启元 Q1 与 T1](docs/cover.webp)
+![EP01–04](https://img.shields.io/badge/EP01–04-Q1-16755d?style=flat-square) ![Python 3](https://img.shields.io/badge/Python-3-35424a?style=flat-square) ![ROS 2](https://img.shields.io/badge/ROS_2-Humble-35424a?style=flat-square)　 MetAIHub · 小北维护
 
-从自定义问候开始，学习如何连接 Q1、查看 ROS 2 接口，再用两段真实采集数据分析一次挥手。本仓库提供教学示例，设备能力以对应固件和官方 SDK 为准。
+**[打开互动课堂](https://metaihub.github.io/Qyro-Developer-Academy/)**　·　[下载四期跟练包](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP01-04.zip)　·　[含离线互动页的完整仓库](https://github.com/MetAIHub/Qyro-Developer-Academy/archive/refs/heads/main.zip)
 
-[下载 EP01–04 跟练包](EP01-04.zip) · [含离线互动页的完整仓库](https://github.com/MetAIHub/Qyro-Developer-Academy/archive/refs/heads/main.zip)
+## 快速开始
 
-## 选择一节课
+- **手边有 Q1**　先按 [EP02](https://metaihub.github.io/Qyro-Developer-Academy/#ep02) 检查连接，再跟着 [EP01](https://metaihub.github.io/Qyro-Developer-Academy/#ep01) 修改问候语。轻点头部，听机器人读出你写的那句话。
+- **没有真机**　进入[关节数据实验室](https://metaihub.github.io/Qyro-Developer-Academy/#lab)，选取 15.5–17 秒，切换右肘和右肩俯仰，比较两条曲线的变化。
+- **已有开发环境**　在下表点击课程名称查看源码，或单独下载需要的章节。
 
-| 课程 | 实操内容 | 视频 |
-| --- | --- | --- |
-| [01 · Hello World](EP01/) | 修改欢迎语，监听头部单击并请求播报 | [B 站](https://www.bilibili.com/video/BV126mdzuE57/) |
-| [02 · 第一次连接](EP02/) | Windows PowerShell、SSH 和网卡验证 | [B 站](https://www.bilibili.com/video/BV1sTUazBEW2/) |
-| [03 · 探索接口](EP03/) | 对话监听、触摸联动、相机与实时视频流 | 见目录指南 |
-| [04 · 身体感知](EP04/) | 对比十个关节的真实位置变化 | 可离线跟练 |
+## 课程导航
 
-## 没有机器人也能开始
+| 课程与源码 | 跟练目标 | 在线指南 | 视频 | 下载 |
+| --- | --- | --- | --- | --- |
+| [EP01 · Hello World](EP01/) | 单击头部触发自定义问候 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep01) | [B 站](https://www.bilibili.com/video/BV126mdzuE57/) | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP01.zip) |
+| [EP02 · 第一次连接](EP02/) | 通过 SSH 登录并验证网卡 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep02) | [B 站](https://www.bilibili.com/video/BV1sTUazBEW2/) | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP02.zip) |
+| [EP03 · 探索可用接口](EP03/) | 查看话题与服务，监听触摸事件 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep03) | 待补链接 | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP03.zip) |
+| [EP04 · 机身感知与运动控制](EP04/) | 离线分析十个关节的位置变化 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep04) | 待补链接 | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP04.zip) |
+
+## 离线跟练
 
 点击仓库的 Code → Download ZIP，解压后用浏览器打开 [docs/index.html](docs/index.html)。页面内可切换关节、复制命令和单独下载每期代码。也可以在解压目录运行 Python 3。
 
@@ -36,4 +40,4 @@ python read_q1.py right_elbow_joint
 
 [Q1 SDK](https://github.com/QyroTech/qyro-q1-sdk) · [T1 SDK](https://github.com/QyroTech/qyro-t1-sdk) · [开发者资料包](https://my.feishu.cn/docx/Xm1Id4x5Yo5bpExcBB8cqnL0nGg)
 
-反馈问题时请注明期号、机型、固件版本和脱敏后的报错。仓库未授予额外的开源许可。
+[提交跟练问题](https://github.com/MetAIHub/Qyro-Developer-Academy/issues/new/choose)时请注明期号、机型、固件版本和脱敏后的报错。仓库未授予额外的开源许可。
