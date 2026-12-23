@@ -9,7 +9,7 @@
 ## 快速开始
 
 - **手边有 Q1**　先按 [EP02](https://metaihub.github.io/Qyro-Developer-Academy/#ep02) 检查连接，再跟着 [EP01](https://metaihub.github.io/Qyro-Developer-Academy/#ep01) 修改问候语。轻点头部，听机器人读出你写的那句话。
-- **没有真机**　进入[关节数据实验室](https://metaihub.github.io/Qyro-Developer-Academy/#lab)，选取 15.5–17 秒，切换右肘和右肩俯仰，比较两条曲线的变化。
+- **没有真机**　进入[右肘反馈实验](https://metaihub.github.io/Qyro-Developer-Academy/#elbow)，切换挥手和双手比心，比较动作前、中、后的读数。
 - **已有开发环境**　在下表点击课程名称查看源码，或单独下载需要的章节。
 
 ## 课程导航
@@ -19,7 +19,7 @@
 | [EP01 · Hello World](EP01/) | 单击头部触发自定义问候 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep01) | [B 站](https://www.bilibili.com/video/BV126mdzuE57/) | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP01.zip) |
 | [EP02 · 第一次连接](EP02/) | 通过 SSH 登录并验证网卡 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep02) | [B 站](https://www.bilibili.com/video/BV1sTUazBEW2/) | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP02.zip) |
 | [EP03 · 如何查看 Q1 的可用接口？](EP03/) | 查看话题与服务，监听触摸事件 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep03) | [B 站](https://www.bilibili.com/video/BV1fbUfzMEgH/) | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP03.zip) |
-| [EP04 · 机身感知与运动控制](EP04/) | 离线分析十个关节的位置变化 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep04) | 制作中 | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP04.zip) |
+| [EP04 · 机器人如何感知和控制自己的身体？](EP04/) | 用 SDK 调用挥手和双手比心，读取右肘反馈 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep04) | 待发布 | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP04.zip) |
 
 ## 离线跟练
 
@@ -27,16 +27,16 @@
 
 ```sh
 cd EP04
-python read_q1.py right_elbow_joint
+python compare_elbow.py
 ```
 
-找到 Q1_03 中 15.5 到 17 秒的 75 帧，右肘极差约 0.1752 rad。换成 right_shoulder_pitch_joint 再试，右肩俯仰极差约 0.0003 rad。两次记录分别采集，脚本不连接机器人。
+先比较挥手与比心的右肘读数。拓展练习另用 `python read_q1.py right_elbow_joint`，找到 Q1_03 中 15.5 到 17 秒的 75 帧，右肘极差约 0.1752 rad。换成 right_shoulder_pitch_joint 再试，右肩俯仰极差约 0.0003 rad。两次记录分别采集，脚本不连接机器人。
 
 ## 使用真机前
 
 - 首次连接先读第 02 期。仅使用本人获准的设备。不要上传密钥、登录记录、设备地址或私人影像。
 - 第 01 期采用配套版脚本。第 03 期三个程序来自教学重建，尚未完成整套上机复测。先核对接口和授权，再按需运行。拍照程序会自动取图。
-- 第 04 期动作由设备原生语音触发，课程程序只读取数据。
+- 第 04 期官方 SDK 示例会触发真机动作。先读安全条件，窗口 B 先监听，窗口 A 再发请求。离线脚本不控制机器人。
 
 [Q1 SDK](https://github.com/QyroTech/qyro-q1-sdk) · [T1 SDK](https://github.com/QyroTech/qyro-t1-sdk) · [开发者资料包](https://my.feishu.cn/docx/Xm1Id4x5Yo5bpExcBB8cqnL0nGg)
 
