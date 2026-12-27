@@ -2,7 +2,7 @@
 
 用官方 SDK 让 Q1 挥手、双手比心，再用右肘读数验证动作。没有真机也能对照两轮记录。
 
-[官方下载中心](https://dev.primebot.com/download) · [在线跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep04) · [Q1 SDK](https://github.com/QyroTech/qyro-q1-sdk)
+[官方下载中心](https://dev.primebot.com/download) · [B 站视频](https://www.bilibili.com/video/BV1xZUSzxEGa/) · [在线跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep04) · [Q1 SDK](https://github.com/QyroTech/qyro-q1-sdk)
 
 **先选路线**　没有设备请直接到第 13 步。真机跟练先读安全条件，A 发动作，B 看反馈。包内不含官方 SDK。
 

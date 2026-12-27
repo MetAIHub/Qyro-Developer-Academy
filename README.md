@@ -19,7 +19,7 @@
 | [EP01 · Hello World](EP01/) | 单击头部触发自定义问候 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep01) | [B 站](https://www.bilibili.com/video/BV126mdzuE57/) | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP01.zip) |
 | [EP02 · 第一次连接](EP02/) | 通过 SSH 登录并验证网卡 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep02) | [B 站](https://www.bilibili.com/video/BV1sTUazBEW2/) | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP02.zip) |
 | [EP03 · 如何查看 Q1 的可用接口？](EP03/) | 查看话题与服务，监听触摸事件 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep03) | [B 站](https://www.bilibili.com/video/BV1fbUfzMEgH/) | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP03.zip) |
-| [EP04 · 机器人如何感知和控制自己的身体？](EP04/) | 用 SDK 调用挥手和双手比心，读取右肘反馈 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep04) | 待发布 | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP04.zip) |
+| [EP04 · 机器人如何感知和控制自己的身体？](EP04/) | 用 SDK 调用挥手和双手比心，读取右肘反馈 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep04) | [B 站](https://www.bilibili.com/video/BV1xZUSzxEGa/) | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP04.zip) |
 
 ## 离线跟练
 
