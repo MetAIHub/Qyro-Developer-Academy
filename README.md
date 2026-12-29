@@ -21,7 +21,7 @@
 | [EP02 · 第一次连接](EP02/) | 通过 SSH 登录并验证网卡 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep02) | [B 站](https://www.bilibili.com/video/BV1sTUazBEW2/) | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP02.zip) |
 | [EP03 · 如何查看 Q1 的可用接口？](EP03/) | 查看话题与服务，监听触摸事件 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep03) | [B 站](https://www.bilibili.com/video/BV1fbUfzMEgH/) | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP03.zip) |
 | [EP04 · 机器人如何感知和控制自己的身体？](EP04/) | 用 SDK 调用挥手和双手比心，读取右肘反馈 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep04) | [B 站](https://www.bilibili.com/video/BV1xZUSzxEGa/) | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP04.zip) |
-| [EP05 · T1 Pro 开发入门与核心能力解析](EP05/) | 校准胸背触摸，取回左眼照片与回执 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep05) | 链接待补 | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP05.zip) |
+| [EP05 · T1 Pro 开发入门与核心能力解析](EP05/) | 校准胸背触摸，取回左眼照片与回执 | [跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep05) | [B 站](https://www.bilibili.com/video/BV1EZ2KzDEjJ/) | [ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP05.zip) |
 
 ## 离线跟练
 

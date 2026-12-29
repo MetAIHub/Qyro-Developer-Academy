@@ -1,6 +1,6 @@
 # EP05 · T1 Pro 开发入门与核心能力解析
 
-[在线跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep05) · [触摸实验](https://metaihub.github.io/Qyro-Developer-Academy/#touch) · [下载本期 ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP05.zip) · [T1 官方 SDK](https://github.com/QyroTech/qyro-t1-sdk)
+[B 站视频](https://www.bilibili.com/video/BV1EZ2KzDEjJ/) · [在线跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep05) · [触摸实验](https://metaihub.github.io/Qyro-Developer-Academy/#touch) · [下载本期 ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP05.zip) · [T1 官方 SDK](https://github.com/QyroTech/qyro-t1-sdk)
 
 想知道手指碰了哪里，就**订阅话题**，等触摸消息到来。想看机器人眼前的画面，就**调用服务**，主动请求一张照片。两项实验独立进行，触摸不会触发拍照。
 
