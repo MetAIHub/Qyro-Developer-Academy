@@ -1,0 +1,17 @@
+{
+  "touch": [
+    {"observed_position": "背部", "sensor_id": 2, "event_type": 1},
+    {"observed_position": "胸前", "sensor_id": 1, "event_type": 1},
+    {"observed_position": "背部", "sensor_id": 2, "event_type": 9},
+    {"observed_position": "背部", "sensor_id": 2, "event_type": 8}
+  ],
+  "capture": {
+    "requested_camera": "head_stereo_left",
+    "camera_id": "head_stereo_left",
+    "code": 0,
+    "status": 1,
+    "width": 2592,
+    "height": 1944,
+    "bytes": 477688
+  }
+}

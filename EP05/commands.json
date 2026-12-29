@@ -1,0 +1,232 @@
+[
+  {
+    "step": 1,
+    "terminal": "电脑",
+    "command": "Get-Command ssh.exe, scp.exe"
+  },
+  {
+    "step": 2,
+    "terminal": "电脑",
+    "command": "Get-Location"
+  },
+  {
+    "step": 3,
+    "terminal": "电脑",
+    "command": "Test-Path -LiteralPath '.\\T1_Lesson'"
+  },
+  {
+    "step": 4,
+    "terminal": "电脑",
+    "command": "$board = (Read-Host '运控板 IPv4 地址').Trim()"
+  },
+  {
+    "step": 5,
+    "terminal": "电脑",
+    "command": "$robot = \"run@$board\""
+  },
+  {
+    "step": 6,
+    "terminal": "电脑",
+    "command": "$key = (Read-Host '运控板私钥完整路径').Trim().Trim('\"')"
+  },
+  {
+    "step": 7,
+    "terminal": "电脑",
+    "command": "if (-not $key -or $key -match '\\.pub$' -or\n    -not (Test-Path -LiteralPath $key -PathType Leaf)) {\n    throw '核对私钥路径'\n}"
+  },
+  {
+    "step": 8,
+    "terminal": "电脑",
+    "command": "$opt = @('-i',$key,'-o','IdentitiesOnly=yes','-o','PreferredAuthentications=publickey','-o','StrictHostKeyChecking=ask')"
+  },
+  {
+    "step": 9,
+    "terminal": "电脑",
+    "command": "ssh.exe @opt $robot"
+  },
+  {
+    "step": 10,
+    "terminal": "机器人",
+    "command": "env | grep RUNNING_MODE"
+  },
+  {
+    "step": 11,
+    "terminal": "机器人",
+    "command": "source /opt/ros/humble/setup.bash"
+  },
+  {
+    "step": 12,
+    "terminal": "机器人",
+    "command": "source /robot/software/lumina/setup.bash"
+  },
+  {
+    "step": 13,
+    "terminal": "机器人",
+    "command": "source /robot/software/interface/setup.bash"
+  },
+  {
+    "step": 14,
+    "terminal": "机器人",
+    "command": "echo \"$ROS_DISTRO\""
+  },
+  {
+    "step": 15,
+    "terminal": "机器人",
+    "command": "ros2 pkg prefix aimdk_msgs"
+  },
+  {
+    "step": 16,
+    "terminal": "机器人",
+    "command": "python3 -c \"import rclpy; from aimdk_msgs.msg import TouchState; from aimdk_msgs.srv import CaptureJpegImage; print('SDK OK')\""
+  },
+  {
+    "step": 17,
+    "terminal": "机器人",
+    "command": "command -v nano"
+  },
+  {
+    "step": 18,
+    "terminal": "机器人",
+    "command": "ros2 topic list -t | grep -i touch"
+  },
+  {
+    "step": 19,
+    "terminal": "机器人",
+    "command": "ros2 topic info /aima/hal/touch/state -v"
+  },
+  {
+    "step": 20,
+    "terminal": "机器人",
+    "command": "ros2 interface show aimdk_msgs/msg/TouchState"
+  },
+  {
+    "step": 21,
+    "terminal": "机器人",
+    "command": "ros2 topic echo /aima/hal/touch/state --qos-reliability reliable --qos-durability volatile"
+  },
+  {
+    "step": 22,
+    "terminal": "机器人",
+    "command": "ros2 service list -t | grep CaptureJpegImage"
+  },
+  {
+    "step": 23,
+    "terminal": "机器人",
+    "command": "ros2 node info /hal_camera"
+  },
+  {
+    "step": 24,
+    "terminal": "机器人",
+    "command": "ros2 interface show aimdk_msgs/srv/CaptureJpegImage"
+  },
+  {
+    "step": 25,
+    "terminal": "机器人",
+    "command": "mkdir -m 700 ~/T1_Lesson && cd ~/T1_Lesson"
+  },
+  {
+    "step": 26,
+    "terminal": "机器人",
+    "command": "pwd"
+  },
+  {
+    "step": 27,
+    "terminal": "机器人",
+    "command": "nano capture.py"
+  },
+  {
+    "step": 28,
+    "terminal": "机器人",
+    "command": "pwd"
+  },
+  {
+    "step": 29,
+    "terminal": "机器人",
+    "command": "ls capture.py"
+  },
+  {
+    "step": 30,
+    "terminal": "机器人",
+    "command": "python3 -m py_compile capture.py"
+  },
+  {
+    "step": 31,
+    "terminal": "机器人",
+    "command": "python3 capture.py"
+  },
+  {
+    "step": 32,
+    "terminal": "机器人",
+    "command": "echo $?"
+  },
+  {
+    "step": 33,
+    "terminal": "机器人",
+    "command": "exit"
+  },
+  {
+    "step": 34,
+    "terminal": "电脑",
+    "command": "$base = 'left'"
+  },
+  {
+    "step": 35,
+    "terminal": "电脑",
+    "command": "$dest = New-Item -ItemType Directory -Path '.\\T1_Lesson' -ErrorAction Stop"
+  },
+  {
+    "step": 36,
+    "terminal": "电脑",
+    "command": "scp.exe @opt \"${robot}:T1_Lesson/$base.jpg\" $dest.FullName"
+  },
+  {
+    "step": 37,
+    "terminal": "电脑",
+    "command": "if ($LASTEXITCODE -ne 0) { throw '照片取回失败' }"
+  },
+  {
+    "step": 38,
+    "terminal": "电脑",
+    "command": "scp.exe @opt \"${robot}:T1_Lesson/$base.json\" $dest.FullName"
+  },
+  {
+    "step": 39,
+    "terminal": "电脑",
+    "command": "if ($LASTEXITCODE -ne 0) { throw '拍摄记录取回失败' }"
+  },
+  {
+    "step": 40,
+    "terminal": "电脑",
+    "command": "$jpg = Join-Path $dest.FullName 'left.jpg'"
+  },
+  {
+    "step": 41,
+    "terminal": "电脑",
+    "command": "$meta = Join-Path $dest.FullName 'left.json'"
+  },
+  {
+    "step": 42,
+    "terminal": "电脑",
+    "command": "$info = Get-Content -LiteralPath $meta -Raw -Encoding UTF8 -ErrorAction Stop |\nConvertFrom-Json -ErrorAction Stop"
+  },
+  {
+    "step": 43,
+    "terminal": "电脑",
+    "command": "$info"
+  },
+  {
+    "step": 44,
+    "terminal": "电脑",
+    "command": "$size = (Get-Item -LiteralPath $jpg -ErrorAction Stop).Length"
+  },
+  {
+    "step": 45,
+    "terminal": "电脑",
+    "command": "$size -eq $info.bytes"
+  },
+  {
+    "step": 46,
+    "terminal": "电脑",
+    "command": "Invoke-Item -LiteralPath $jpg"
+  }
+]

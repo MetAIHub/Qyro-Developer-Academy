@@ -14,6 +14,7 @@ body:
         - EP02 · 第一次连接
         - EP03 · 探索可用接口
         - EP04 · 机身感知与运动控制
+        - EP05 · T1 Pro 开发入门与核心能力解析
         - 在线课堂或资料下载
     validations:
       required: true
