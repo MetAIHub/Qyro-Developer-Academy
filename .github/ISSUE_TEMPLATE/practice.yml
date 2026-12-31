@@ -15,6 +15,7 @@ body:
         - EP03 · 探索可用接口
         - EP04 · 机身感知与运动控制
         - EP05 · T1 Pro 开发入门与核心能力解析
+        - EP06 · T1 Pro 运动控制接口与多形态开发
         - 在线课堂或资料下载
     validations:
       required: true

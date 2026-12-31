@@ -1,0 +1,127 @@
+[
+  {
+    "step": 1,
+    "terminal": "电脑",
+    "command": "Get-Command ssh.exe"
+  },
+  {
+    "step": 2,
+    "terminal": "电脑",
+    "command": "$board = (Read-Host '输入本机 soc0 的 IPv4 地址').Trim()"
+  },
+  {
+    "step": 3,
+    "terminal": "电脑",
+    "command": "$key = (Read-Host '输入这台设备 soc0 私钥的完整路径').Trim().Trim('\"')"
+  },
+  {
+    "step": 4,
+    "terminal": "电脑",
+    "command": "if (-not (Test-Path -LiteralPath $key -PathType Leaf) -or $key -like '*.pub') {\n    Write-Host '请检查私钥路径'\n} else {\n    ssh.exe -o IdentitiesOnly=yes -i \"$key\" \"run@$board\"\n}"
+  },
+  {
+    "step": 5,
+    "terminal": "机器人",
+    "command": "env | grep '^RUNNING_MODE='"
+  },
+  {
+    "step": 6,
+    "terminal": "机器人",
+    "command": "source /opt/ros/humble/setup.bash"
+  },
+  {
+    "step": 7,
+    "terminal": "机器人",
+    "command": "source /robot/software/lumina/setup.bash"
+  },
+  {
+    "step": 8,
+    "terminal": "机器人",
+    "command": "source /robot/software/interface/setup.bash"
+  },
+  {
+    "step": 9,
+    "terminal": "机器人",
+    "command": "echo \"$ROS_DISTRO\""
+  },
+  {
+    "step": 10,
+    "terminal": "机器人",
+    "command": "ros2 pkg prefix aimdk_msgs"
+  },
+  {
+    "step": 11,
+    "terminal": "机器人",
+    "command": "python3 -c \"import rclpy; from aimdk_msgs.srv import GetMcAction; print('SDK OK')\""
+  },
+  {
+    "step": 12,
+    "terminal": "机器人",
+    "command": "ros2 service list -t | grep -F GetMcAction"
+  },
+  {
+    "step": 13,
+    "terminal": "机器人",
+    "command": "ros2 service type /aimdk_5Fmsgs/srv/GetMcAction"
+  },
+  {
+    "step": 14,
+    "terminal": "机器人",
+    "command": "ros2 node info /mc_ros2_node"
+  },
+  {
+    "step": 15,
+    "terminal": "机器人",
+    "command": "timeout 15s ros2 service call /aimdk_5Fmsgs/srv/GetMcAction aimdk_msgs/srv/GetMcAction '{}'"
+  },
+  {
+    "step": 16,
+    "terminal": "机器人",
+    "command": "echo \"CLI exit=$?\""
+  },
+  {
+    "step": 17,
+    "terminal": "机器人",
+    "command": "work=$(mktemp -d \"$HOME/t1_motion.XXXXXX\") && cd \"$work\" && pwd"
+  },
+  {
+    "step": 18,
+    "terminal": "机器人",
+    "command": "command -v nano"
+  },
+  {
+    "step": 19,
+    "terminal": "机器人",
+    "command": "nano motion.py"
+  },
+  {
+    "step": 20,
+    "terminal": "机器人",
+    "command": "grep '^ONLY_CHANGES =' motion.py"
+  },
+  {
+    "step": 21,
+    "terminal": "机器人",
+    "command": "python3 -u motion.py"
+  },
+  {
+    "step": 22,
+    "terminal": "机器人",
+    "command": "nano +6 motion.py"
+  },
+  {
+    "step": 23,
+    "terminal": "机器人",
+    "command": "grep '^ONLY_CHANGES =' motion.py"
+  },
+  {
+    "step": 24,
+    "terminal": "机器人",
+    "command": "python3 -u motion.py"
+  },
+  {
+    "step": 25,
+    "terminal": "机器人",
+    "command": "exit"
+  }
+]
