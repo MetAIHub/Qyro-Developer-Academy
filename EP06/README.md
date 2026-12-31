@@ -1,6 +1,6 @@
 # EP06 · T1 Pro 运动控制接口与多形态开发
 
-[在线跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep06) · [互动回放](https://metaihub.github.io/Qyro-Developer-Academy/#motion) · [本期 ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP06.zip) · [T1 SDK](https://github.com/QyroTech/qyro-t1-sdk)
+[B 站视频](https://www.bilibili.com/video/BV12Y2szSEkJ/) · [在线跟练](https://metaihub.github.io/Qyro-Developer-Academy/#ep06) · [互动回放](https://metaihub.github.io/Qyro-Developer-Academy/#motion) · [本期 ZIP](https://raw.githubusercontent.com/MetAIHub/Qyro-Developer-Academy/main/EP06.zip) · [T1 SDK](https://github.com/QyroTech/qyro-t1-sdk)
 
 **为什么查了 194 次，终端只显示 3 行？** 本期从空文件写一个 Python 程序，先读 T1 Pro 的每条运动状态，再改一行代码，只在状态变化时打印。静态查询就可以完成编程练习。
 
